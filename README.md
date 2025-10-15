@@ -1,6 +1,9 @@
-# Earnings Event Study: Apple Inc.
+# Earnings Event Study: Apple Inc./ Technology Industry
 
-This project conducts an **event study** to analyze the stock price reaction of **Apple Inc. (AAPL)** around its quarterly earnings announcements.
+This project has two parts.
+
+- Conducts an **event study** to analyze the stock price reaction of a individual firm: **Apple Inc. (AAPL)** around its quarterly earnings announcements. 
+- Conducts an **event study** to analyze the stock price reaction of a set of firm in technology industry **ABC** around its annual earning announcements.
 
 ## 🧪 Methodology
 
