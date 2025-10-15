@@ -30,12 +30,12 @@ Earnings announcements are key events in a firm’s financial calendar. They con
 
 We use the **mean-adjusted return model** to estimate normal returns:
 
-\[
+$
 AR_{i,t} = R_{i,t} - \bar{R}_{i}
-\]
-\[
+$
+$
 CAR_{i,t} = \sum_{t=-5}^{+5} AR_{i,t}
-\]
+$
 
 Where:
 - \( R_{i,t} \): Actual return of stock \( i \) at time \( t \)
