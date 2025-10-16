@@ -1,0 +1,163 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{color}
+\usepackage{setspace}
+\usepackage{titlesec}
+\geometry{margin=1in}
+\setstretch{1.5}
+\setlength{\headheight}{14.5pt}
+\addtolength{\topmargin}{-2.5pt}
+
+\title{Do Apple’s Product Launch Events Have a Greater Impact on Its Stock Price Than Quarterly Earnings Announcements?}
+\author{LIU Yunyi \\
+Investment Research Report}
+\date{\today}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\thepage}
+\lhead{Apple Event Study Report}
+
+\tableofcontents
+\newpage
+
+%-------------------------------------------
+\section{Research Objective}
+
+The goal of this study is to empirically examine whether Apple’s product launch events (e.g., iPhone release events) have a greater impact on its stock price than its quarterly earnings announcements.
+
+We hypothesize that, as an innovation-driven company, Apple may experience stronger market reactions to forward-looking product announcements than to backward-looking financial disclosures.
+
+%-------------------------------------------
+\section{Hypotheses}
+
+\begin{itemize}
+    \item \textbf{Null Hypothesis ($H_0$)}: There is no significant difference between the stock market reaction to Apple’s product launch events and its earnings announcements.
+    \item \textbf{Alternative Hypothesis ($H_1$)}: The stock market reacts more strongly to Apple’s product launch events than to its earnings announcements.
+\end{itemize}
+
+%-------------------------------------------
+\section{Methodology}
+
+This study uses the classic event study approach proposed by MacKinlay (1997).
+
+\subsection{Event Types}
+\begin{itemize}
+    \item \textbf{Product Launch Events:} e.g., iPhone announcements (2015–2024)
+    \item \textbf{Earnings Announcements:} Quarterly earnings reports (2015–2024)
+\end{itemize}
+
+\subsection{Event Study Parameters}
+\begin{itemize}
+    \item \textbf{Estimation Window:} $[-130, -10]$ trading days before the event
+    \item \textbf{Event Window:} $[-5, +5]$ trading days around the event
+\end{itemize}
+
+\subsection{Model for Expected Returns}
+The Capital Asset Pricing Model (CAPM) is used to estimate normal returns:
+
+\begin{equation}
+E[R_{i,t}] = \alpha_i + \beta_i R_{m,t}
+\end{equation}
+
+The abnormal return (AR) is given by:
+
+\begin{equation}
+AR_{i,t} = R_{i,t} - \alpha_i - \beta_i R_{m,t}
+\end{equation}
+
+Cumulative Abnormal Return (CAR) is calculated as:
+
+\begin{equation}
+CAR_{[-5,+5]} = \sum_{t=-5}^{+5} AR_{i,t}
+\end{equation}
+
+%-------------------------------------------
+\section{Data Collection}
+
+\begin{itemize}
+    \item \textbf{Stock Data:} Apple (AAPL) daily returns from Yahoo Finance
+    \item \textbf{Market Data:} S\&P 500 Index returns
+    \item \textbf{Event Dates:}
+    \begin{itemize}
+        \item Product Launches: 10 major Apple events (2015–2024)
+        \item Earnings: 40 quarterly earnings announcements (2015–2024)
+    \end{itemize}
+\end{itemize}
+
+%-------------------------------------------
+\section{Results}
+
+\subsection{Descriptive Summary}
+
+\begin{itemize}
+    \item \textbf{Product Events (n=10):} Mean CAR = \textbf{-1.66\%}
+    \item \textbf{Earnings Events (n=40):} Mean CAR = \textbf{+1.19\%}
+\end{itemize}
+
+\subsection{Statistical Test: Welch's t-test}
+
+\begin{itemize}
+    \item \textbf{T-statistic:} $-2.4437$
+    \item \textbf{P-value:} $0.0213$ \\
+    \textit{Interpretation:} The difference is statistically significant at the 5\% level.
+\end{itemize}
+
+\subsection{Boxplot of CARs}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{/Users/liuyunyi/earnings_event_study/outputs/charts/output2.png}
+\caption{CAR Comparison: Product vs. Earnings Events}
+\end{figure}
+
+%-------------------------------------------
+\section{Conclusion}
+
+This study finds that:
+
+\begin{itemize}
+    \item Apple’s earnings announcements are associated with \textbf{positive abnormal returns on average}
+    \item Product announcement events are associated with \textbf{negative or neutral abnormal returns}
+    \item The difference in CARs is \textbf{statistically significant}
+\end{itemize}
+
+\textbf{Implication:} Despite widespread media attention, product launches may not generate stronger investor reactions than earnings disclosures in the short term.
+
+%-------------------------------------------
+\section{Appendix}
+
+\subsection*{A. List of Product Event Dates (2015–2024)}
+\begin{itemize}
+    \item 2024-09-10
+    \item 2023-09-12
+    \item 2022-09-07
+    \item 2021-09-14
+    \item 2020-10-13
+    \item 2019-09-10
+    \item 2018-09-12
+    \item 2017-09-12
+    \item 2016-09-07
+    \item 2015-09-09
+\end{itemize}
+
+\subsection*{B. List of Earnings Dates (2015–2024)}
+\textit{(See full notebook or attach table if needed)}
+
+\subsection*{C. Python Code (Optional)}
+
+Refer to the Jupyter notebook \texttt{earnings\_event\_study}
+%-------------------------------------------
+\end{document}
