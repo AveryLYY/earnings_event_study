@@ -9,5 +9,6 @@
 \contentsline {subsection}{\numberline {5.1}Descriptive Summary}{4}{subsection.5.1}%
 \contentsline {subsection}{\numberline {5.2}Statistical Test: Welch's t-test}{5}{subsection.5.2}%
 \contentsline {subsection}{\numberline {5.3}Boxplot of CARs}{5}{subsection.5.3}%
-\contentsline {section}{\numberline {6}Conclusion}{5}{section.6}%
-\contentsline {section}{\numberline {7}Appendix}{6}{section.7}%
+\contentsline {section}{\numberline {6}Robustness Check: Bootstrap Resampling Test}{5}{section.6}%
+\contentsline {section}{\numberline {7}Conclusion}{6}{section.7}%
+\contentsline {section}{\numberline {8}Appendix}{6}{section.8}%

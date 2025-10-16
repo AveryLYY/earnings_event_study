@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1760620391.19223 "/Users/liuyunyi/earnings_event_study/Apple_event_report/AAPL_event_report.tex" "AAPL_event_report.pdf" "AAPL_event_report" 1760620391.58801 0
-  "/Users/liuyunyi/earnings_event_study/Apple_event_report/AAPL_event_report.tex" 1760620391.09293 5079 06f146ecb3c322c288a3f5a1eb108bf8 ""
+["pdflatex"] 1760621686.3094 "/Users/liuyunyi/earnings_event_study/Apple_event_report/AAPL_event_report.tex" "AAPL_event_report.pdf" "AAPL_event_report" 1760621686.7038 0
+  "/Users/liuyunyi/earnings_event_study/Apple_event_report/AAPL_event_report.tex" 1760621686.21632 6030 604b36556af75230cdfe254f9b27f056 ""
   "/Users/liuyunyi/earnings_event_study/outputs/charts/output2.png" 1760619827.55327 21444 3c7a66c4e72632a3e4c95d9684f204b0 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -102,10 +102,10 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1747736153 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1747736142 3345732 ffe731c8dffbcf0d244e13b1ef3eea45 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "AAPL_event_report.aux" 1760620391.5509 1849 654df93bf5a1a6be08ba43116987f45c "pdflatex"
-  "AAPL_event_report.out" 1760620391.55125 1709 22977b3aaeeadb09d20866ea2bc5e907 "pdflatex"
-  "AAPL_event_report.tex" 1760620391.09293 5079 06f146ecb3c322c288a3f5a1eb108bf8 ""
-  "AAPL_event_report.toc" 1760620391.55138 992 b02568fffa64f08d8945149ab3a56ae5 "pdflatex"
+  "AAPL_event_report.aux" 1760621686.66728 1989 d44f8ae8cb229cb8ffecfd3f2261794a "pdflatex"
+  "AAPL_event_report.out" 1760621686.6678 1980 c7522aa93381e4049d8c7f5dd059a6b4 "pdflatex"
+  "AAPL_event_report.tex" 1760621686.21632 6030 604b36556af75230cdfe254f9b27f056 ""
+  "AAPL_event_report.toc" 1760621686.66794 1091 534353ee202e3fdcad133bb1969d2321 "pdflatex"
   (generated)
   "AAPL_event_report.aux"
   "AAPL_event_report.log"

@@ -16,7 +16,7 @@
 \addtolength{\topmargin}{-2.5pt}
 
 \title{Do Apple’s Product Launch Events Have a Greater Impact on Its Stock Price Than Quarterly Earnings Announcements?}
-\author{LIU Yunyi \\
+\author{Avery LIU \\
 Investment Research Report}
 \date{\today}
 
@@ -122,11 +122,20 @@ CAR_{[-5,+5]} = \sum_{t=-5}^{+5} AR_{i,t}
 \includegraphics[width=0.75\textwidth]{/Users/liuyunyi/earnings_event_study/outputs/charts/output2.png}
 \caption{CAR Comparison: Product vs. Earnings Events}
 \end{figure}
+%-------------------------------------------
+\section{Robustness Check: Bootstrap Resampling Test}
+
+To address the potential issue of unbalanced sample sizes between product launch events (n = 10) and earnings announcements (n = 40), we performed a bootstrap Welch’s t-test. Specifically, we randomly sampled 10 earnings events (without replacement) 1000 times and compared each sample to the 10 product events.
+
+The average t-statistic across the 1000 resamples was $-1.71$, and the average p-value was $0.2202$. This result suggests that, although product events tend to have lower CARs on average, the difference is not statistically significant under repeated random sampling.
+
+\vspace{1em}
+\textbf{Conclusion:} The results are not robust under bootstrap resampling and may be sensitive to sample composition.
 
 %-------------------------------------------
 \section{Conclusion}
 
-This study finds that:
+This study firstly finds that:
 
 \begin{itemize}
     \item Apple’s earnings announcements are associated with \textbf{positive abnormal returns on average}
@@ -136,6 +145,7 @@ This study finds that:
 
 \textbf{Implication:} Despite widespread media attention, product launches may not generate stronger investor reactions than earnings disclosures in the short term.
 
+However, this results are not robust under bootstrap reampling and may be sentive to sepcific sample, leaving an unreliable implications.
 %-------------------------------------------
 \section{Appendix}
 
@@ -156,7 +166,7 @@ This study finds that:
 \subsection*{B. List of Earnings Dates (2015–2024)}
 \textit{(See full notebook or attach table if needed)}
 
-\subsection*{C. Python Code (Optional)}
+\subsection*{C. Python Code}
 
 Refer to the Jupyter notebook \texttt{earnings\_event\_study}
 %-------------------------------------------
